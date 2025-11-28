@@ -1,0 +1,141 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Top bar (30px) — template</title>
+
+  <style>
+    :root{
+      --bar-h: 30px;
+      --center-gap: 100px;
+      --accent: #2b7cff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; }
+
+    /* Top bar */
+    .topbar{
+      height: var(--bar-h);
+      background: #ffffff;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.06);
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .topbar .container{
+      max-width: 1200px;
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+    }
+
+    nav { display: flex; align-items: center; gap: 12px; }
+
+    .nav-left, .nav-right {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* center empty area (100px by default) */
+    .spacer {
+      width: var(--center-gap);
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* nav links styling + hover interaction (sliding underline) */
+    .nav-left a, .nav-right a {
+      font-size: 13px;
+      color: #333;
+      text-decoration: none;
+      padding: 6px 8px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      height: var(--bar-h);
+      position: relative;
+      transition: color .18s ease;
+    }
+
+    /* underline element */
+    .nav-left a::after, .nav-right a::after {
+      content: "";
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: 6px;
+      height: 2px;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform .2s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .nav-left a:hover::after, .nav-right a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-left a:hover, .nav-right a:hover {
+      color: var(--accent);
+    }
+
+    /* responsive tweak */
+    @media (max-width: 480px) {
+      .topbar .container { padding: 0 8px; }
+      .spacer { width: 60px; } /* shrink center gap on tiny screens */
+    }
+
+    /* push page content below fixed bar */
+    main { padding-top: calc(var(--bar-h) + 12px); }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container">
+      <nav class="nav-left">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="spacer">
+        <!--
+          OPTIONAL: show your uploaded image/logo here.
+          The path to your uploaded file is:
+          /mnt/data/47e56eda-6273-4716-932e-9a95d145cd4a.png
+
+          To enable it, uncomment the line below:
+          <img src="/mnt/data/47e56eda-6273-4716-932e-9a95d145cd4a.png" alt="logo" style="height:20px">
+        -->
+      </div>
+
+      <nav class="nav-right">
+        <a href="#contact">Contact us</a>
+        <a href="#donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!--
+      Paste your Home page HTML here (below the top bar).
+      This example block demonstrates where to paste:
+    -->
+    <div style="padding:20px">
+      <h1>Welcome — paste your page content here</h1>
+      <p>Replace this with your own HTML. The top bar is fixed and 30px tall.</p>
+    </div>
+  </main>
+</body>
+</html>
+
