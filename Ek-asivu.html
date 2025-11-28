@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+
+<head> 
+<title>
+    Otsikko
+</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+#otsikko {
+          font-size : 47px; 
+        font-weight : bold; 
+        text-decoration : overline;
+        color : #426499;
+        position : absolute;
+        top : 90px;
+        left : 440px;
+        border : solid 2px #ff0000;
+        width : 300px;
+        height : 80px;
+        padding : 20px;
+        text-align : center;
+        border-radius : 15px;
+        background : #dddddd;
+}
+
+#linkit {
+     position: absolute;
+     top: 15px;
+     right: 16px; 
+     font-size: 20px;
+     display: flex;
+     flex-direction: column;
+     gap: 6px;
+     align-items: flex-end;
+     z-index: 200;
+}
+
+
+#linkit a {
+  color: blue;
+  text-decoration: none;
+}
+#linkit a:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+.linkstuff {
+        text-decoration : none;
+        color: orange;
+}
+
+.linkstuff:hover {
+          color : blue;
+          text-decoration : underline;
+
+}
+
+
+#center {
+        position : absolute;
+        top : 260px;
+        left : 185px;
+        font-size : 25px;
+        border : solid 1px Orange;
+        width : 870px;
+        height : 300px;
+        overflow : auto;
+        border-radius : 10px;
+        padding : 10px;
+
+}
+
+body {
+      background : url("{BACE5D4C-4331-4241-8B0F-CB4AEA071B9C}.png");
+      background-repeat : no-repeat;
+      background-position : 537px 420px;
+      background-size: 150px 150px; 
+}
+
+#logo {
+	position : absolute;
+	left : 545px;
+	top : 6px;
+	animation-name : logoanim;
+	animation-duration : 6s;
+	animation-iteration-count : infinite;
+	animation-timing-function: linear;
+
+}
+
+@keyframes logoanim {
+	0% {transform : rotateY(0deg);}
+	25% {transform : rotateY(90deg);}
+	50% {transform : rotateY(180deg);}
+	75% {transform : rotateY(270deg);}
+	100% {	transform : rotateY(360deg);}
+
+}
+
+
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 20px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+</style>
+
+
+</head>
+
+
+<body id="home">
+        <div id="otsikko">
+    One Korea Asscosiation
+        </div>
+<div id="logo">
+	<a href="https://www.un.org/en">
+	
+	 <img src="IMG5.png" width="100px" /> 
+
+	</a>
+	</div>
+
+       <div id="linkit">
+    <a href="http://www.naenara.com.kp/main/index/en/first" target="_blank">
+    The supreme regime of North Korea!
+      </a>
+    <a href="https://www.korea.net" target="_blank">
+    The republic of Korea. Est.1950+
+      </a>
+      </div>
+
+      <div id="center">
+
+The One Korea Association was established to represent both North and South Korea under a unified platform, mainly because the UN required joint coordination. It operates official websites from both sides to share information and maintain cooperation. The association’s role is largely administrative, ensuring that both nations present a coordinated image to the international community.
+
+      </div>
+<ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="About.html">About</a></li>
+  <li><a href="contact us.asp">Contact us</a></li>
+  <li><a href="Donate.html">Donate</a></li>
+</ul>
+</body>
+
+</html>
+
+
